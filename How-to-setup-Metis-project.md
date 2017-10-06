@@ -3,8 +3,8 @@ Here are the steps to setup your project
 1. Git clone the latest version of the project.
 
 2. Install latest version of Python 3 and create a virtual environment.
-* https://docs.python.org/3/tutorial/venv.html
-* https://stackoverflow.com/questions/23842713/using-python-3-in-virtualenv
+* [https://docs.python.org/3/tutorial/venv.html](https://docs.python.org/3/tutorial/venv.html)
+* [https://stackoverflow.com/questions/23842713/using-python-3-in-virtualenv](https://stackoverflow.com/questions/23842713/using-python-3-in-virtualenv)
 
 3. Install the project via pip by going to the pipeline folder (`[..]/metis/pipeline`) and running `pip install -e .`. Note that `-e` stands for interactive installation (once a file is updated there is no need to install again).
 
