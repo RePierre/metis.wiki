@@ -10,6 +10,6 @@ Here are the steps to setup your project
 
 4. Run pipeline steps:
 * For the parser go to `[..]/metis/pipeline/parsers` and run `python pmc_oa.py --input_path [..]/pmc_oa/small_samples --output_path [..]/pmc_oa/out`
-* For location identification go to `[..]/metis/pipeline/parsers` and run `python location_identification.py --input_path [..]/pmc_oa/out --output_path [..]/pmc_oa/out_enrichment --grid_data_path [..]/metis/pipeline/enrichments/grid_data/grid.csv`
+* For location identification go to `[..]/metis/pipeline/enrichments` and run `python location_identification.py --input_path [..]/pmc_oa/out --output_path [..]/pmc_oa/out_enrichment --grid_data_path [..]/metis/pipeline/enrichments/grid_data/grid.csv`
 
 **Note** Paths are user-specific so please adapt them accordingly.
