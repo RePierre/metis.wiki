@@ -9,7 +9,7 @@ Here are the steps to setup your project
 3. Install the project via pip by going to the pipeline folder (`[..]/metis/pipeline`) and running `pip install -e .`. Note that `-e` stands for interactive installation (once a file is updated there is no need to install again).
 
 4. Run pipeline steps:
-* parser: `python pmc_oa.py --input_path [..]/pmc_oa/small_samples --output_path [..]/pmc_oa/out`
-* location identification: `python location_identification.py --input_path [..]/pmc_oa/out --output_path [..]/pmc_oa/out_enrichment --grid_data_path [..]/metis/pipeline/enrichments/grid_data/grid.csv`
+* For the parser go to `[..]/metis/pipeline/parsers` and run `python pmc_oa.py --input_path [..]/pmc_oa/small_samples --output_path [..]/pmc_oa/out`
+* For location identification go to `[..]/metis/pipeline/parsers` and run `python location_identification.py --input_path [..]/pmc_oa/out --output_path [..]/pmc_oa/out_enrichment --grid_data_path [..]/metis/pipeline/enrichments/grid_data/grid.csv`
 
 **Note** Paths are user-specific so please adapt them accordingly.
