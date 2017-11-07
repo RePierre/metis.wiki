@@ -9,7 +9,9 @@ Here are the steps to setup your project
 3. Install the project via pip by going to the pipeline folder (`[..]/metis/pipeline`) and running `pip install -e .`. Note that `-e` stands for interactive installation (once a file is updated there is no need to install again).
 
 4. Run pipeline steps:
-* For the parser run `python [..]/metis/pipeline/parsers/pmc_oa.py --input_path [..]/pmc_oa/small_samples --output_path [..]/pmc_oa/out`
+* For the parser:
+  - To save results on disk run `python [..]/metis/pipeline/parsers/pmc_oa.py --input_path [..]/pmc_oa/small_samples --output_path [..]/pmc_oa/out`
+  - To save results to Mongo DB run `python [..]/metis/pipeline/parsers/pmc_oa.py --input_path [..]/pmc_oa/small_samples --mongodb_host mongodb://localhost/pmc_oa`
 * For location identification run `python [..]/metis/pipeline/enrichments/location_identification.py --input_path [..]/pmc_oa/out --output_path [..]/pmc_oa/out_enrichment --grid_data_path [..]/metis/pipeline/enrichments/grid_data/grid.csv`
 
 **Note** Paths are user-specific so please adapt them accordingly.
